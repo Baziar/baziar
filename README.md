@@ -5,153 +5,162 @@
 ## Full-Stack Developer | Open Source Creator | Framework Architect
 
 [![GitHub followers](https://img.shields.io/github/followers/Baziar?label=Follow&style=for-the-badge&logo=github&color=0891b2)](https://github.com/Baziar)
-[![Twitter URL](https://img.shields.io/badge/-@baziar_dev-0891b2?style=for-the-badge&logo=x)](https://x.com/baziar_dev)
+[![X](https://img.shields.io/badge/-@baziar_dev-0891b2?style=for-the-badge&logo=x)](https://x.com/baziar_dev)
 [![LinkedIn](https://img.shields.io/badge/-morteza.baziar-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/baziar)
 
-**Crafting elegant solutions for complex problems** | Building tools that make development faster and easier
+**I build tools that make software faster to ship and easier to trust.**
 
 </div>
 
 ---
 
-## 🚀 About Me
+## 🚀 What I'm Building
 
-I'm a **full-stack developer** passionate about:
-- 🛠️ Building scalable, production-ready frameworks and tools
-- 🌍 Creating open-source projects that solve real problems
-- 🎯 Designing clean, maintainable code architectures
-- 📚 Sharing knowledge with the developer community
-- 🔬 Exploring emerging technologies and best practices
+### **RapidKit CLI** – Open-Source Workspace Platform
+An open-source workspace platform that standardizes how teams build, scale, and deploy backend services.
 
-Currently, I'm the **creator of [RapidKit](https://getrapidkit.com)** – an intelligent framework for generating production-ready FastAPI & NestJS applications in seconds.
+- ⚡ Framework-aware project generation with sensible defaults
+- 🧩 Modular ecosystem with 20+ reusable business modules
+- 🔧 Built-in testing, CI/CD pipelines, and documentation workflows
+- 🌐 Multi-framework support with framework-specific optimizations
+- 💰 Community (open-source) and commercial editions
+
+**NPM:** [rapidkit](https://www.npmjs.com/package/rapidkit)  
+**GitHub:** [rapidkit-npm](https://github.com/getrapidkit/rapidkit-npm)  
+**Examples:** [rapidkit-examples](https://github.com/getrapidkit/rapidkit-examples)
 
 ---
 
-## 💡 Featured Projects
+### **RapidKit Extension | Workspai** – AI Workspace for Backend Teams
+The AI workspace for backend teams. Build backend systems with AI that knows your workspace, generate projects and modules from intent, debug with full context, and ship faster — all inside VS Code.
 
-### 🎁 [RapidKit](https://github.com/getrapidkit)
-**An intelligent framework for rapid application generation**
-- 🚀 Generates production-ready FastAPI & NestJS projects
-- 📦 Modular ecosystem with 20+ pre-built business modules
-- 🔌 Multi-framework support with framework-specific optimization
-- 📊 Complete with testing, CI/CD, and documentation
-- 💰 Open source (Community) + Commercial editions
+**Frameworks:** FastAPI, NestJS, Spring Boot, Go/Fiber & Go/Gin
 
-**Tech Stack:** Python • FastAPI • NestJS • TypeScript • Jinja2 • YAML
+- 🤖 AI-powered code generation from intent
+- 📦 Instant project and module scaffolding
+- 🔍 Full-context debugging and analysis
+- 🚀 Integrated workspace intelligence
+- ⚡ Framework-aware optimizations
 
-### 🌐 [Baziar.dev](https://baziar.dev)
-**Modern personal portfolio & blog**
-- ⚡ Built with Next.js 16 & React 19
-- 🎨 Beautiful dark/light mode with smooth transitions
-- 📱 Fully responsive and mobile-optimized
-- 🚀 90+ Lighthouse score | <3s load time
-- 🔍 SEO optimized with JSON-LD structured data
+**Marketplace:** [rapidkit.rapidkit-vscode](https://marketplace.visualstudio.com/items?itemName=rapidkit.rapidkit-vscode)  
+**GitHub:** [rapidkit-vscode](https://github.com/getrapidkit/rapidkit-vscode)  
+**Website:** [workspai.com](https://www.workspai.com/)
 
-**Tech Stack:** Next.js • React • TypeScript • Tailwind CSS • Framer Motion
+---
+
+### **RapidKit Core** – Python Framework
+Core Python framework for intelligent project generation and development tools.
+
+- 🐍 Framework-aware Python implementation
+- 📦 Business module templates and patterns
+- 🔌 Extensible architecture for custom generators
+- 🧪 Production-ready with comprehensive testing
+
+**PyPI:** [rapidkit-core](https://pypi.org/project/rapidkit-core/)  
+**GitHub:** [rapidkit-core](https://github.com/getrapidkit/rapidkit-core)
+
+---
+
+### **Baziar.dev** – Personal Portfolio
+My personal website and writing space showcasing projects and insights.
+
+- Built with **Next.js** and **React**
+- Performance-optimized (90+ Lighthouse score)
+- Dark/light mode with smooth transitions
+- Full SEO and social media ready
+
+**Website:** [Baziar.dev](https://baziar.dev)  
+**GitHub:** [Morteza Baziar](https://github.com/Baziar)  
+
+---
+
+## 💡 What I Focus On
+
+### Architecture & Systems
+- Scalable, maintainable code architectures
+- Framework-agnostic design patterns
+- Production-ready systems with testing and observability
+- Developer experience that removes friction
+
+### Open Source
+- Maintain and grow RapidKit ecosystem
+- Ship practical modules with clear documentation
+- Contribute to developer productivity tools
+- Build templates and workflows that reduce setup time
+
+### Quality & Delivery
+- Test-first implementation (75%+ coverage)
+- CI/CD automation and release discipline
+- Performance optimization and monitoring
+- Security-conscious, best-practices-driven development
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Backend & APIs
+**Backend & APIs**
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776ab?style=flat&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
 
-### Frontend
+**Frontend**
+
 ![React](https://img.shields.io/badge/React-61dafb?style=flat&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
 ![React Native](https://img.shields.io/badge/React%20Native-61dafb?style=flat&logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06b6d4?style=flat&logo=tailwindcss&logoColor=white)
 
-### Databases & Tools
+**Data & DevOps**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-13aa52?style=flat&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat&logo=docker&logoColor=white)
-
-### Development & DevOps
-![Git](https://img.shields.io/badge/Git-f05032?style=flat&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088F0?style=flat&logo=github-actions&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088F0?style=flat&logo=github&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0a9edc?style=flat&logo=pytest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-15c213?style=flat&logo=jest&logoColor=white)
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 Current Stats
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=baziar&theme=github_dark&show_icons=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Baziar&theme=github_dark&show_icons=true&include_all_commits=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=baziar&theme=github-dark)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Baziar&theme=github-dark)
 
 </div>
 
 ---
 
-## 🎯 What I Do
-
-### Architecture & Design
-- Design scalable, maintainable code architectures
-- Create framework-agnostic solutions that work across ecosystems
-- Build systems that prioritize developer experience (DX)
-
-### Framework Development
-- Develop production-ready frameworks and tools
-- Create comprehensive module systems with automatic code generation
-- Implement smart override systems for user customization
-
-### Open Source
-- Maintain and grow RapidKit ecosystem
-- Build high-quality, well-documented modules
-- Contribute to developer productivity tools
-
-### Quality & Best Practices
-- Comprehensive testing strategies (75%+ coverage)
-- CI/CD pipeline automation
-- Performance optimization and monitoring
-- Security-first development approach
-
----
-
-## 🔥 Core Principles
+## 🎯 Core Principles
 
 ```
-1. Code for Humans First
-   - Readable, well-documented, maintainable code
-   - Clear error messages and helpful debugging
-   
+1. Code for Humans
+   → Readable, well-documented, maintainable code
+   → Clear error messages and helpful debugging
+
 2. DX is Everything
-   - Intuitive APIs and interfaces
-   - Comprehensive documentation and examples
-   - Fast iteration cycles
-   
+   → Intuitive APIs and interfaces
+   → Comprehensive docs and examples
+   → Fast feedback loops
+
 3. Production Ready
-   - Comprehensive testing from day one
-   - Security best practices built-in
-   - Performance optimized
-   - Monitoring and observability
-   
+   → Testing from day one (75%+ coverage)
+   → Security best practices built-in
+   → Performance optimized and observable
+   → Monitoring and alerting included
+
 4. Continuous Improvement
-   - Regular updates and maintenance
-   - Community feedback integration
-   - Security patches and improvements
+   → Regular updates and maintenance
+   → Community feedback integration
+   → Security patches and enhancements
+   → Learning from real-world usage
 ```
-
----
-
-## 📚 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-- 🚀 **Building RapidKit**: The journey of creating an intelligent framework
-- 📖 **Full-Stack Development Best Practices**: Tips and patterns for scalable applications
-- 🎨 **Design Systems in React**: Creating component libraries that scale
-- 🔧 **DevOps for Developers**: Practical CI/CD with GitHub Actions
-<!-- BLOG-POST-LIST:END -->
 
 ---
 
@@ -160,40 +169,37 @@ Currently, I'm the **creator of [RapidKit](https://getrapidkit.com)** – an int
 I'm always interested in:
 - 💬 Discussing software architecture and design patterns
 - 🤝 Collaborating on open-source projects
-- 👨‍🏫 Sharing knowledge and learning from the community
+- 👨‍🏫 Sharing knowledge with the developer community
 - 📫 Hearing feedback about my projects
 
-### Get in Touch
+### Reach Out
 
-<div align="center">
+- **Email:** [Baziar@live.com](mailto:baziar@live.com)
+- **Website:** [Baziar.dev](https://baziar.dev)
+- **LinkedIn:** [Morteza Baziar](https://linkedin.com/in/baziar)
 
-[![Email](https://img.shields.io/badge/Email-baziar@live.com-0891b2?style=for-the-badge&logo=gmail)](mailto:baziar@live.com)
-[![Website](https://img.shields.io/badge/Website-baziar.dev-0891b2?style=for-the-badge&logo=globe)](https://baziar.dev)
-[![GitHub](https://img.shields.io/badge/GitHub-Baziar-0891b2?style=for-the-badge&logo=github)](https://github.com/Baziar)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-morteza.baziar-0891b2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/morteza-baziar)
+---
 
-</div>
+## 📈 What I'm Learning
+
+Staying current with:
+- 🆕 Latest web development and AI tooling
+- 🧪 Advanced testing and quality assurance
+- 🚀 Performance optimization at scale
+- 🔐 Security best practices and threat modeling
+- 📊 System design and architecture patterns
+- 🤖 AI-assisted development workflows
 
 ---
 
 ## 💼 Open Source Contributions
 
 I actively maintain and contribute to:
-- **RapidKit** - Framework generation system
-- **Community modules** - Business logic implementations
-- **Documentation** - Comprehensive guides and tutorials
-- **Tools & utilities** - Developer productivity tools
-
----
-
-## 🎓 Continuous Learning
-
-I'm passionate about staying up-to-date with:
-- 🆕 Latest web development technologies
-- 🧪 Advanced testing and quality assurance
-- 🚀 Performance optimization techniques
-- 🔐 Security best practices
-- 📊 System design and architecture patterns
+- **RapidKit** – Framework generation system and ecosystem
+- **RapidKit Extension | Workspai** – AI-powered development workspace
+- **Community Modules** – Business logic implementations
+- **Documentation** – Guides, tutorials, and best practices
+- **Developer Tools** – Productivity and automation tools
 
 ---
 
@@ -201,19 +207,7 @@ I'm passionate about staying up-to-date with:
 
 ### ⭐ If you find my projects useful, please consider giving them a star!
 
-**Made with ❤️ in Iran**
-
-</div>
-
----
-
-## 📈 Activity
-
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=baziar&theme=github-dark)
-
----
-
-<div align="center">
+**Built with ❤️ using TypeScript, Python, and React**
 
 **Let's build something amazing together! 🚀**
 
