@@ -26,8 +26,8 @@ An open-source workspace platform that standardizes how teams build, scale, and 
 - 💰 Community (open-source) and commercial editions
 
 **NPM:** [rapidkit](https://www.npmjs.com/package/rapidkit)  
-**GitHub:** [rapidkit-npm](https://github.com/getrapidkit/rapidkit-npm)  
-**Examples:** [rapidkit-examples](https://github.com/getrapidkit/rapidkit-examples)
+**GitHub:** [rapidkit-npm](https://github.com/rapidkitlabs/rapidkit-npm)  
+**Examples:** [rapidkit-examples](https://github.com/rapidkitlabs/rapidkit-examples)
 
 ---
 
@@ -43,7 +43,7 @@ The AI workspace for backend teams. Build backend systems with AI that knows you
 - ⚡ Framework-aware optimizations
 
 **Marketplace:** [rapidkit.rapidkit-vscode](https://marketplace.visualstudio.com/items?itemName=rapidkit.rapidkit-vscode)  
-**GitHub:** [rapidkit-vscode](https://github.com/getrapidkit/rapidkit-vscode)  
+**GitHub:** [rapidkit-vscode](https://github.com/rapidkitlabs/rapidkit-vscode)  
 **Website:** [workspai.com](https://www.workspai.com/)
 
 ---
@@ -57,7 +57,7 @@ Core Python framework for intelligent project generation and development tools.
 - 🧪 Production-ready with comprehensive testing
 
 **PyPI:** [rapidkit-core](https://pypi.org/project/rapidkit-core/)  
-**GitHub:** [rapidkit-core](https://github.com/getrapidkit/rapidkit-core)
+**GitHub:** [rapidkit-core](https://github.com/rapidkitlabs/rapidkit-core)
 
 ---
 
