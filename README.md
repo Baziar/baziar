@@ -56,7 +56,7 @@ npx workspai workspace context --for-agent --json --write
 npx workspai workspace verify --strict --json
 ```
 
-Or explore the source: [rapidkitlabs/workspai](https://github.com/rapidkitlabs/workspai).
+Or explore the source: [rapidkitlabs/workspai](https://github.com/chistiq/workspai).
 
 ## Engineering Principles
 
