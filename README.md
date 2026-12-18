@@ -2,9 +2,10 @@
 
 # Morteza Baziar
 
-### Open-source systems builder · Workspace Intelligence · Developer tooling
+### Open-source developer tools · Software architecture · Workspace Intelligence
 
-I build tools that help humans and AI understand the same software system.
+I build software that helps developers and AI coding agents understand the
+systems behind a codebase.
 
 [Website](https://baziar.dev) · [Chistiq](https://chistiq.com) · [Workspai](https://www.workspai.com) · [Workspace Intelligence](https://www.workspai.dev) · [LinkedIn](https://linkedin.com/in/baziar) · [X](https://x.com/baziar_dev)
 
@@ -12,89 +13,71 @@ I build tools that help humans and AI understand the same software system.
 
 ---
 
-## Current Focus
+## What I’m Building
 
-**Open-source tools that help people and AI understand the same software.**
+I work on developer tooling, software architecture, and practical ways to give
+people and AI coding agents a shared view of a software system.
 
-Software is more than files. It has projects, dependencies, APIs, deployment
-settings, documentation, rules, tests, and release checks. I am building
-Workspai so developers, CI, IDEs, and AI agents can work from the same current
-view of that system. This work is developed in the open at
-[Chistiq](https://chistiq.com), the intelligence infrastructure company behind
-RapidKit and Workspai.
+A real project includes more than source files: it has dependencies, APIs,
+deployment configuration, documentation, project-specific tools, tests, and
+release requirements. Through [Chistiq](https://chistiq.com), I build
+[Workspai](https://github.com/chistiq/workspai), an open-source Workspace
+Intelligence CLI and VS Code extension that connects observed project context,
+change information, graph evidence, and engineering checks.
 
-```mermaid
-flowchart TB
-    INPUTS["Software system inputs<br/>Projects · Policies · Contracts · Changes · Runtime"]
-    INTELLIGENCE["Workspace Intelligence<br/>Model · Graph · Context · Impact · Verify · Explain"]
-    OUTPUTS["Saved outputs<br/>Reports · AGENTS.md · Skills · Current status · Release checks"]
-    CONSUMERS["Developers · CI · IDEs · AI agents · MCP clients"]
+The architecture is designed for workspaces with multiple projects and
+different languages or runtimes. Workspai keeps project scope distinct from
+workspace scope, reports evidence limits, and prepares context that an agent
+host can consume. Host instructions and optional hooks improve a workflow;
+they do not prove that every host or model has loaded or obeyed them.
 
-    INPUTS --> INTELLIGENCE --> OUTPUTS --> CONSUMERS
-    CONSUMERS -. outcomes and fresh evidence .-> INPUTS
+## Projects
 
-    classDef core fill:#0f172a,color:#f8fafc,stroke:#38bdf8,stroke-width:2px;
-    class INTELLIGENCE core;
-```
-
-## What I Build
-
-| Project | Role | Start |
+| Project | Focus | Links |
 | --- | --- | --- |
-| **Workspai CLI** | Connect projects, map systems, check changes, and prepare shared context | [Source](https://github.com/chistiq/workspai) · [`npx workspai --help`](https://www.npmjs.com/package/workspai) |
-| **Workspai for VS Code** | View workspace status, reports, repairs, and AI workflows in VS Code | [Source](https://github.com/chistiq/rapidkit-vscode) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=rapidkit.rapidkit-vscode) |
-| **RapidKit Core** | Create Python projects and add reusable modules, setup, and health checks | [Source](https://github.com/chistiq/rapidkit-core) · [PyPI](https://pypi.org/project/rapidkit-core/) |
-| **Workspai.dev** | The public knowledge portal for Workspace Intelligence | [Start learning](https://www.workspai.dev/docs) |
+| **Workspai CLI** | Workspace and project context, software maps, graph evidence, change impact, diagnostics, and agent handoffs | [Source](https://github.com/chistiq/workspai) · [npm](https://www.npmjs.com/package/workspai) |
+| **Workspai for VS Code** | Workspace Intelligence and supported workflows in the editor | [Source](https://github.com/chistiq/rapidkit-vscode) · [Marketplace](https://marketplace.visualstudio.com/items?itemName=rapidkit.rapidkit-vscode) |
+| **RapidKit Core** | Python project generators, reusable modules, and setup workflows | [Source](https://github.com/chistiq/rapidkit-core) · [PyPI](https://pypi.org/project/rapidkit-core/) |
+| **Workspai.dev** | Documentation and learning resources for Workspace Intelligence | [Explore the guides](https://www.workspai.dev/docs) |
 
 ## Try Workspai
 
-Keep an existing project in place and give people and tools the same view of
+Connect an existing project from its own directory:
+
+    npx workspai adopt .
+
+Prepare task context for an agent, using a request file or the host's structured
+input channel:
+
+    printf '%s\n' 'Describe the task here.' > request.txt
+    npx workspai agent context --project . --for-agent generic --task-stdin --view route < request.txt
+
+Refresh the linked workspace view when project or configuration changes affect
 it:
 
-```bash
-cd /absolute/path/to/project
-npx workspai adopt .
-```
+    npx workspai workspace intelligence run --for-agent generic --strict --json
 
-The CLI creates or reuses the minimal default workspace and prints the exact
-next shell step. Without the VS Code extension, continue from that workspace
-terminal:
-
-```bash
-cd ~/.workspai/workspaces/workspai
-npx workspai workspace intelligence run --for-agent generic --strict --json
-```
-
-Use `generic` for vendor-neutral context, or choose `codex`, `claude`,
-`cursor`, or `orca`. The same chain also syncs shared grounding for GitHub
-Copilot, VS Code, and `AGENTS.md` consumers.
-
-One command maps the project and its connections, checks what changes may
-affect, runs health and release checks, and prepares focused AI context under
-`.workspai/`. If the workspace is not ready, the result explains why and points
-to the files or reports behind the answer.
-
-Or explore the source: [chistiq/workspai](https://github.com/chistiq/workspai).
+The source repository stays in place. Workspai records its project lens and
+resolves the governing workspace through the project binding. For a multi-project
+workspace, first confirm the intended project; use a workspace-wide route only
+when the request concerns multiple members.
 
 ## Engineering Principles
 
 - Evidence before confidence.
-- Architecture before feature count.
-- Existing software should not need a rewrite to become understandable.
-- Agent instructions should be generated, scoped, inspectable, and fresh.
-- Open source earns trust through working contracts, tests, and honest boundaries.
-
-## Selected Stack
-
-TypeScript · Python · React · Next.js · FastAPI · NestJS · Go · PostgreSQL · Docker · GitHub Actions
+- Canonical models before derived projections.
+- Explicit scope before broad discovery.
+- Helpful agent guidance with honest host-enforcement limits.
+- Open-source tools that are inspectable, maintainable, and useful across
+  different project stacks.
 
 ---
 
 <div align="center">
 
-Open to thoughtful collaboration on developer tools, software architecture, and
-AI-ready engineering systems.
+Open to thoughtful collaboration on open-source developer tools, software
+architecture, and AI-ready engineering workflows.
 
-[`baziar@live.com`](mailto:baziar@live.com)
+baziar@live.com
 
 </div>
